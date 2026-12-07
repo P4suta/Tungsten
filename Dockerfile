@@ -37,7 +37,7 @@ ENTRYPOINT ["/bin/busybox", "timeout", "-s", "TERM", "-k", "10", "890", "/xtask"
 
 FROM scale AS browser-performance
 USER 0:0
-RUN apk add --no-cache chromium=156.0.8078.79-r0 && npm --prefix assurance ci --ignore-scripts
+RUN apk add --no-cache chromium=158.0.8127.107-r0 && npm --prefix assurance ci --ignore-scripts
 ENV CHROME_PATH=/usr/bin/chromium XDG_CONFIG_HOME=/tmp/chromium-config XDG_CACHE_HOME=/tmp/chromium-cache
 USER 65532:65532
 ENTRYPOINT ["/bin/busybox", "timeout", "-s", "TERM", "-k", "10", "590", "/xtask", "browser-performance-native"]
