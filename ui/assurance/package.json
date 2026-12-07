@@ -11,7 +11,7 @@
   },
   "overrides": {
     "@stryker-mutator/core": {
-      "minimatch": "11.0.9"
+      "minimatch": "11.0.10"
     },
     "qs": "6.17.1"
   }
